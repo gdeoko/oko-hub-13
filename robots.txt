@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hub13.okoteam.top/sitemap.xml
